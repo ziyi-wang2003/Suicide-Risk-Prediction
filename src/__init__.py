@@ -1,0 +1,2 @@
+"""Suicide Risk Prediction Package"""
+
